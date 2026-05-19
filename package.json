@@ -1,0 +1,44 @@
+{
+  "name": "AI By Sigite",
+  "version": "1.0.0",
+  "main": "dist/backend/index.js",
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only apps/backend/index.ts",
+    "start": "node dist/backend/index.js",
+    "build": "tsc",
+    "test": "jest --config jest.config.js",
+    "test:watch": "jest --config jest.config.js --watch",
+    "typecheck": "tsc --noEmit",
+    "load:knowledge": "ts-node --transpile-only apps/ai/rag/scripts/load-knowledge.ts",
+    "embed:knowledge": "ts-node --transpile-only apps/ai/rag/scripts/load-knowledge.ts",
+    "test:retriever": "ts-node --transpile-only apps/ai/rag/scripts/test-retriever.ts"
+  },
+  "keywords": [],
+  "author": "Sigite",
+  "license": "ISC",
+  "description": "AI Modular Platform by Sigite",
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.3",
+    "@types/jest": "^29.5.14",
+    "@types/mime-types": "^2.1.4",
+    "@types/node": "^25.7.0",
+    "@types/sanitize-filename": "^1.6.3",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.3.4",
+    "ts-node": "^10.9.2",
+    "ts-node-dev": "^2.0.0"
+  },
+  "dependencies": {
+    "chromadb": "^3.4.3",
+    "cors": "^2.8.5",
+    "docx": "^9.6.1",
+    "express": "^5.1.0",
+    "express-rate-limit": "^7.5.0",
+    "mime-types": "^2.1.35",
+    "sanitize-filename": "^1.6.4",
+    "typescript": "^6.0.3",
+    "uuid": "^11.1.1",
+    "zod": "^3.24.4"
+  }
+}

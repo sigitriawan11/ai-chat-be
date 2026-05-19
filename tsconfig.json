@@ -1,0 +1,46 @@
+{
+  "ts-node": {
+    "transpileOnly": true,
+    "experimentalResolver": true
+  },
+  "compilerOptions": {
+    // Target
+    "target": "ES2022",
+    "lib": ["ES2022"],
+
+    // Module — NodeNext: paired correctly, not deprecated.
+    // Since package.json has no "type":"module", .ts files compile as CJS output,
+    // meaning relative imports do NOT need .js extensions.
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+
+    // Node 18+ built-ins: fetch, process, ReadableStream, TextDecoder
+    "types": ["jest","node"],
+
+    // Emit
+    "rootDir": "apps",
+    "outDir": "dist",
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+
+    // Strict
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "noImplicitReturns": true,
+    "noImplicitOverride": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+
+    // Interop
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true
+  },
+  "include": ["apps/**/*.ts"],
+  "exclude": ["node_modules", "dist"]
+}
+
+
